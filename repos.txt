@@ -8,11 +8,11 @@ GRAM ton-blockchain/ton
 XRP XRPLF/rippled
 LINK smartcontractkit/chainlink
 TRX tronprotocol/java-tron
-UNI Uniswap/v4-core
+UNI Uniswap/v4-periphery
 LDO lidofinance/core
 POL 0xPolygon/bor
 XLM stellar/stellar-core
-FET fetchai/fetchd
+FET fetchai/uAgents
 ADA IntersectMBO/cardano-node
 DOT paritytech/polkadot-sdk
 ALGO algorand/go-algorand

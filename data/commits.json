@@ -1,131 +1,131 @@
 {
-  "stichtag": "2026-10-29",
-  "quelle": "GitHub stats/commit_activity, Summe 52 Wochen",
+  "stichtag": "2026-10-30",
+  "quelle": "GitHub commits?since=-365 Tage (Standard-Branch), Anzahl",
   "werte": [
     {
       "ticker": "BTC",
       "repo": "bitcoin/bitcoin",
-      "commits_12m": 4024,
+      "commits_12m": 4723,
       "status": "ok"
     },
     {
       "ticker": "ETH",
       "repo": "ethereum/go-ethereum",
-      "commits_12m": 1178,
+      "commits_12m": 976,
       "status": "ok"
     },
     {
       "ticker": "SOL",
       "repo": "anza-xyz/agave",
-      "commits_12m": 0,
+      "commits_12m": 4433,
       "status": "ok"
     },
     {
       "ticker": "NEAR",
       "repo": "near/nearcore",
-      "commits_12m": 1765,
+      "commits_12m": 1371,
       "status": "ok"
     },
     {
       "ticker": "SUI",
       "repo": "MystenLabs/sui",
-      "commits_12m": 5095,
+      "commits_12m": 2864,
       "status": "ok"
     },
     {
       "ticker": "AVAX",
       "repo": "ava-labs/avalanchego",
-      "commits_12m": 1314,
+      "commits_12m": 974,
       "status": "ok"
     },
     {
       "ticker": "GRAM",
       "repo": "ton-blockchain/ton",
-      "commits_12m": 1003,
+      "commits_12m": 1297,
       "status": "ok"
     },
     {
       "ticker": "XRP",
       "repo": "XRPLF/rippled",
-      "commits_12m": 1406,
+      "commits_12m": 1109,
       "status": "ok"
     },
     {
       "ticker": "LINK",
       "repo": "smartcontractkit/chainlink",
-      "commits_12m": 2264,
+      "commits_12m": 2081,
       "status": "ok"
     },
     {
       "ticker": "TRX",
       "repo": "tronprotocol/java-tron",
-      "commits_12m": 210,
+      "commits_12m": 200,
       "status": "ok"
     },
     {
       "ticker": "UNI",
-      "repo": "Uniswap/v4-core",
-      "commits_12m": 2,
+      "repo": "Uniswap/v4-periphery",
+      "commits_12m": 23,
       "status": "ok"
     },
     {
       "ticker": "LDO",
       "repo": "lidofinance/core",
-      "commits_12m": 1578,
+      "commits_12m": 1600,
       "status": "ok"
     },
     {
       "ticker": "POL",
       "repo": "0xPolygon/bor",
-      "commits_12m": 1092,
+      "commits_12m": 829,
       "status": "ok"
     },
     {
       "ticker": "XLM",
       "repo": "stellar/stellar-core",
-      "commits_12m": 861,
+      "commits_12m": 877,
       "status": "ok"
     },
     {
       "ticker": "FET",
-      "repo": "fetchai/fetchd",
-      "commits_12m": 19,
+      "repo": "fetchai/uAgents",
+      "commits_12m": 102,
       "status": "ok"
     },
     {
       "ticker": "ADA",
       "repo": "IntersectMBO/cardano-node",
-      "commits_12m": 1046,
+      "commits_12m": 1039,
       "status": "ok"
     },
     {
       "ticker": "DOT",
       "repo": "paritytech/polkadot-sdk",
-      "commits_12m": 2674,
+      "commits_12m": 1198,
       "status": "ok"
     },
     {
       "ticker": "ALGO",
       "repo": "algorand/go-algorand",
-      "commits_12m": 232,
+      "commits_12m": 284,
       "status": "ok"
     },
     {
       "ticker": "DOGE",
       "repo": "dogecoin/dogecoin",
-      "commits_12m": 62,
+      "commits_12m": 60,
       "status": "ok"
     },
     {
       "ticker": "LTC",
       "repo": "litecoin-project/litecoin",
-      "commits_12m": 0,
+      "commits_12m": 70,
       "status": "ok"
     },
     {
       "ticker": "ETC",
       "repo": "etclabscore/core-geth",
-      "commits_12m": 86,
+      "commits_12m": 90,
       "status": "ok"
     }
   ]

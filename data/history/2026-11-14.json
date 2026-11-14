@@ -1,0 +1,132 @@
+{
+  "stichtag": "2026-11-14",
+  "quelle": "GitHub commits?since=-365 Tage (Standard-Branch), Anzahl",
+  "werte": [
+    {
+      "ticker": "BTC",
+      "repo": "bitcoin/bitcoin",
+      "commits_12m": 4814,
+      "status": "ok"
+    },
+    {
+      "ticker": "ETH",
+      "repo": "ethereum/go-ethereum",
+      "commits_12m": 978,
+      "status": "ok"
+    },
+    {
+      "ticker": "SOL",
+      "repo": "anza-xyz/agave",
+      "commits_12m": 4471,
+      "status": "ok"
+    },
+    {
+      "ticker": "NEAR",
+      "repo": "near/nearcore",
+      "commits_12m": 1413,
+      "status": "ok"
+    },
+    {
+      "ticker": "SUI",
+      "repo": "MystenLabs/sui",
+      "commits_12m": 2855,
+      "status": "ok"
+    },
+    {
+      "ticker": "AVAX",
+      "repo": "ava-labs/avalanchego",
+      "commits_12m": 972,
+      "status": "ok"
+    },
+    {
+      "ticker": "GRAM",
+      "repo": "ton-blockchain/ton",
+      "commits_12m": 1231,
+      "status": "ok"
+    },
+    {
+      "ticker": "XRP",
+      "repo": "XRPLF/rippled",
+      "commits_12m": 1100,
+      "status": "ok"
+    },
+    {
+      "ticker": "LINK",
+      "repo": "smartcontractkit/chainlink",
+      "commits_12m": 2042,
+      "status": "ok"
+    },
+    {
+      "ticker": "TRX",
+      "repo": "tronprotocol/java-tron",
+      "commits_12m": 200,
+      "status": "ok"
+    },
+    {
+      "ticker": "UNI",
+      "repo": "Uniswap/v4-periphery",
+      "commits_12m": 21,
+      "status": "ok"
+    },
+    {
+      "ticker": "LDO",
+      "repo": "lidofinance/core",
+      "commits_12m": 1498,
+      "status": "ok"
+    },
+    {
+      "ticker": "POL",
+      "repo": "0xPolygon/bor",
+      "commits_12m": 834,
+      "status": "ok"
+    },
+    {
+      "ticker": "XLM",
+      "repo": "stellar/stellar-core",
+      "commits_12m": 834,
+      "status": "ok"
+    },
+    {
+      "ticker": "FET",
+      "repo": "fetchai/uAgents",
+      "commits_12m": 106,
+      "status": "ok"
+    },
+    {
+      "ticker": "ADA",
+      "repo": "IntersectMBO/cardano-node",
+      "commits_12m": 1023,
+      "status": "ok"
+    },
+    {
+      "ticker": "DOT",
+      "repo": "paritytech/polkadot-sdk",
+      "commits_12m": 1198,
+      "status": "ok"
+    },
+    {
+      "ticker": "ALGO",
+      "repo": "algorand/go-algorand",
+      "commits_12m": 281,
+      "status": "ok"
+    },
+    {
+      "ticker": "DOGE",
+      "repo": "dogecoin/dogecoin",
+      "commits_12m": 71,
+      "status": "ok"
+    },
+    {
+      "ticker": "LTC",
+      "repo": "litecoin-project/litecoin",
+      "commits_12m": 71,
+      "status": "ok"
+    },
+    {
+      "ticker": "ETC",
+      "repo": "etclabscore/core-geth",
+      "commits_12m": 96,
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Krypto Devstats</title>
+  <meta name="description" content="Entwickleraktivität und Kurse der Krypto-2030-Coins">
+
+  <!-- iPhone: als App vom Home-Bildschirm starten -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Devstats">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div>
+        <p class="eyebrow">Krypto 2030</p>
+        <h1>Devstats</h1>
+      </div>
+      <button id="refresh" class="icon-btn" aria-label="Aktualisieren" title="Aktualisieren">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+      </button>
+    </div>
+    <p class="meta" id="meta">Daten werden geladen …</p>
+
+    <div class="segmented" role="tablist" aria-label="Sortierung">
+      <button role="tab" data-sort="commits" aria-selected="true">Aktivität</button>
+      <button role="tab" data-sort="trend" aria-selected="false">Trend</button>
+      <button role="tab" data-sort="change24h" aria-selected="false">Kurs 24h</button>
+      <button role="tab" data-sort="name" aria-selected="false">A–Z</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="summary" class="summary"></div>
+    <ol id="list" class="list" aria-live="polite"></ol>
+    <p id="offline" class="notice" hidden></p>
+  </main>
+
+  <footer class="foot">
+    <p><strong>Entwickleraktivität</strong> = Anzahl Commits der letzten 12 Monate im Haupt-Repo des Projekts (GitHub). Trend = Veränderung zum vorherigen Monatslauf.</p>
+    <p><strong>Kurse</strong>: CoinGecko, in EUR, beim Öffnen geladen.</p>
+    <p>Commits sind nur ein Indikator für Aktivität. Keine Anlageberatung.</p>
+  </footer>
+
+  <!-- Detailansicht eines Coins -->
+  <dialog id="detail" class="sheet">
+    <div class="sheet-inner">
+      <div class="sheet-head">
+        <div>
+          <p class="eyebrow" id="d-ticker"></p>
+          <h2 id="d-name"></h2>
+        </div>
+        <button class="icon-btn" id="d-close" aria-label="Schließen">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <section class="card">
+        <h3>Kurs</h3>
+        <p class="big" id="d-price">–</p>
+        <div class="chips" id="d-changes"></div>
+        <div id="d-spark" class="spark"></div>
+        <p class="hint" id="d-spark-hint"></p>
+      </section>
+
+      <section class="card">
+        <h3>Entwickleraktivität</h3>
+        <p class="big" id="d-commits">–</p>
+        <p class="hint">Commits in 12 Monaten</p>
+        <div id="d-history" class="history"></div>
+        <a id="d-repo" class="repo-link" target="_blank" rel="noopener"></a>
+      </section>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

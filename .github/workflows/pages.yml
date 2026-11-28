@@ -1,0 +1,43 @@
+name: App veröffentlichen (GitHub Pages)
+
+# Läuft, wenn sich App oder Daten auf main ändern, nach jedem Lauf der
+# Commit-Statistik (deren Push startet wegen GITHUB_TOKEN keinen push-Trigger)
+# und auf Knopfdruck.
+on:
+  push:
+    branches: [main]
+    paths: ["app/**", "data/**", "scripts/build_site.py", ".github/workflows/pages.yml"]
+  workflow_run:
+    workflows: ["Krypto 2030 Commit-Statistik"]
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/build_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

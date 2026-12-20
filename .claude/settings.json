@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Google_Cloud_BigQuery__execute_sql",
+      "mcp__Google_Cloud_BigQuery__execute_sql_readonly",
+      "mcp__Google_Cloud_BigQuery__get_query_results",
+      "mcp__Google_Cloud_BigQuery__get_job",
+      "mcp__Google_Cloud_BigQuery__get_table_info",
+      "mcp__Google_Cloud_BigQuery__get_dataset_info",
+      "mcp__Google_Cloud_BigQuery__list_table_ids",
+      "mcp__Google_Cloud_BigQuery__list_dataset_ids"
+    ]
+  }
+}
